@@ -4,18 +4,6 @@ import { HiOutlineBriefcase } from 'react-icons/hi';
 
 const experiences = [
   {
-    company: "Indian Tobacco Company (ITC)",
-    role: "Market Research Intern",
-    period: "June 2024 - July 2024",
-    description: "Conducted intensive market research and shop owner surveys to analyze consumer purchasing behavior and retail dynamics.",
-    keyContributions: [
-      "Surveyed 100+ shop owners to gather insights on product placement and competition.",
-      "Analyzed consumer behavior patterns to identify brand loyalty drivers.",
-      "Generated data-driven recommendations for improving supply chain visibility."
-    ],
-    skills: ["Market Research", "Data Analysis", "Consumer Behavior"]
-  },
-  {
     company: "Staffbee Solutions Pvt Ltd",
     role: "Business Development Associate",
     period: "Dec 2025 - Feb 2026",
@@ -28,9 +16,21 @@ const experiences = [
     skills: ["Vendor Management", "IT Staffing", "Business Development"]
   },
   {
+    company: "Indian Tobacco Company (ITC)",
+    role: "Market Research Intern",
+    period: "June 2024 - July 2024",
+    description: "Conducted intensive market research and shop owner surveys to analyze consumer purchasing behavior and retail dynamics.",
+    keyContributions: [
+      "Surveyed 100+ shop owners to gather insights on product placement and competition.",
+      "Analyzed consumer behavior patterns to identify brand loyalty drivers.",
+      "Generated data-driven recommendations for improving supply chain visibility."
+    ],
+    skills: ["Market Research", "Data Analysis", "Consumer Behavior"]
+  },
+  {
     company: "Bajaj Electronics",
     role: "Internal Survey Lead",
-    period: "March 2024 - April 2024",
+    period: "March 2023 - April 2023",
     description: "Led internal employee surveys to collect insights for operational and HR improvements.",
     keyContributions: [
       "Designed and executed employee satisfaction surveys across multiple departments.",
