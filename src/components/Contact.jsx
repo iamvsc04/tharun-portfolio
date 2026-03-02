@@ -29,7 +29,7 @@ const Contact = () => {
     { 
       icon: <HiOutlineLocationMarker />, 
       label: "Location", 
-      value: "Chennai, India", 
+      value: "Nalgonda,Telangana, India", 
       href: "#",
       color: "hover:text-amber-400"
     },
