@@ -6,7 +6,7 @@ const experiences = [
   {
     company: "Indian Tobacco Company (ITC)",
     role: "Market Research Intern",
-    period: "May 2024 - June 2024",
+    period: "June 2024 - July 2024",
     description: "Conducted intensive market research and shop owner surveys to analyze consumer purchasing behavior and retail dynamics.",
     keyContributions: [
       "Surveyed 100+ shop owners to gather insights on product placement and competition.",
@@ -18,7 +18,7 @@ const experiences = [
   {
     company: "Staffbee Solutions Pvt Ltd",
     role: "Business Development Associate",
-    period: "2021 - 2023",
+    period: "Dec 2025 - Feb 2026",
     description: "Managed vendor onboarding and business development for U.S. IT staffing requirements.",
     keyContributions: [
       "Identified and onboarded high-potential vendors to streamline recruitment cycles.",
@@ -30,7 +30,7 @@ const experiences = [
   {
     company: "Bajaj Electronics",
     role: "Internal Survey Lead",
-    period: "2021",
+    period: "March 2024 - April 2024",
     description: "Led internal employee surveys to collect insights for operational and HR improvements.",
     keyContributions: [
       "Designed and executed employee satisfaction surveys across multiple departments.",
